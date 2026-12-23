@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sanorita Boutique — Concept Mockup</title>
+<meta name="description" content="Concept mockup homepage for Sanorita Boutique, Patna. Sample content for illustration.">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font-family:'Playfair Display',Georgia,serif;color:#33161f;background:#fdf7f4;line-height:1.6}
+.banner{background:#111827;color:#fde68a;text-align:center;padding:.65rem 1rem;font-size:.85rem;font-weight:600;letter-spacing:.02em}
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,#fdf7f4 92%,white);backdrop-filter:blur(10px);border-bottom:1px solid #f0ddd6}
+.nav{max-width:1180px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 1.25rem}
+.logo{font-size:1.35rem;font-weight:900;letter-spacing:-.03em}.logo em{color:#a4133c;font-style:normal}
+.nav nav{display:flex;gap:1.4rem}.nav a{color:inherit;text-decoration:none;font-weight:600;font-size:.95rem}
+.btn{display:inline-block;background:#a4133c;color:#fff!important;padding:.8rem 1.35rem;border-radius:999px;font-weight:800;box-shadow:0 10px 25px color-mix(in srgb,#a4133c 35%,transparent)}
+.btn.alt{background:transparent;color:#33161f!important;border:2px solid #33161f;box-shadow:none}
+.btn.wa{background:#16a34a}
+.hero{max-width:1180px;margin:auto;padding:4.5rem 1.25rem 3.5rem;display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;font-weight:900;color:#a4133c}
+h1{font-size:clamp(2.6rem,6vw,4.8rem);line-height:.98;letter-spacing:-.045em;margin:.8rem 0 1.2rem}
+h1 em{color:#a4133c;font-style:italic}
+.lead{font-size:1.15rem;color:#82636d;max-width:36rem}
+.actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.hero-card{background:linear-gradient(150deg,#a4133c,#590d22 75%);color:#fff;border-radius:28px;padding:2.2rem;min-height:380px;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.18)}
+.hero-card:before{content:"S";position:absolute;top:-2rem;right:1rem;font-size:11rem;font-weight:900;opacity:.16;line-height:1}
+.hero-card h2{font-size:2rem;line-height:1.1;position:relative}.hero-card p{opacity:.9;position:relative;margin-top:.6rem}
+.pill{align-self:flex-start;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:.35rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700;margin-bottom:1rem;position:relative}
+.stats{max-width:1180px;margin:0 auto;padding:0 1.25rem 3rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.stat{background:#fff;border:1px solid #f0ddd6;border-radius:18px;padding:1.3rem}.stat strong{display:block;font-size:1.7rem;letter-spacing:-.03em;color:#a4133c}.stat span{color:#82636d;font-size:.92rem}
+section{max-width:1180px;margin:auto;padding:3.5rem 1.25rem}
+.sec-head{max-width:42rem;margin-bottom:2rem}h2.sec{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.04em;line-height:1.05;margin:.5rem 0}.sec-head p{color:#82636d}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
+.card{background:#fff;border:1px solid #f0ddd6;border-radius:20px;padding:1.6rem;position:relative;transition:.25s}.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.09)}
+.icon{width:52px;height:52px;border-radius:16px;background:color-mix(in srgb,#a4133c 13%,white);display:grid;place-items:center;font-size:1.5rem;margin-bottom:1rem}
+.card h3{margin-bottom:.45rem}.card p{color:#82636d;font-size:.96rem}
+.sample{display:inline-block;margin-top:1rem;font-size:.7rem;font-weight:900;letter-spacing:.12em;text-transform:uppercase;color:#a4133c;border:1px dashed #a4133c;padding:.2rem .55rem;border-radius:999px}
+.price{font-weight:800;margin-top:.5rem}.mini{display:block;margin-top:.8rem;color:#a4133c;font-weight:800;text-decoration:none}
+.band{background:#33161f;color:#fff;border-radius:28px;padding:2.6rem}.band p{opacity:.82}.band h2{font-size:clamp(1.8rem,3.5vw,2.6rem);letter-spacing:-.03em;line-height:1.1;margin-bottom:.8rem}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.1rem}
+.step{background:#fff;border:1px solid #f0ddd6;border-radius:20px;padding:1.6rem}.step span{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#a4133c;color:#fff;font-weight:900;margin-bottom:1rem}.step p{color:#82636d}
+.enquire{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:start}
+form{background:#fff;border:1px solid #f0ddd6;border-radius:22px;padding:1.8rem;display:grid;gap:1rem}
+label{font-weight:700;font-size:.92rem}input,select,textarea{width:100%;margin-top:.35rem;padding:.85rem 1rem;border:1.5px solid #f0ddd6;border-radius:12px;font:inherit;background:#fff}
+button{border:0;cursor:pointer;font:inherit} .note{font-size:.85rem;color:#82636d}
+#msg{display:none;background:#dcfce7;border:1px solid #86efac;padding:1rem;border-radius:12px;font-weight:700}
+footer{background:#111827;color:#d1d5db;padding:2.5rem 1.25rem;text-align:center}footer strong{color:#fff}
+.float{position:fixed;right:1rem;bottom:1rem;z-index:20}
+@media(max-width:820px){.hero,.enquire{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.nav nav a:not(.btn){display:none}.hero{padding-top:2.5rem}}
+</style></head><body>
+<div class="banner">Concept mockup by Pushkar Mishra, Patna — not the official website. Sample content for illustration.</div>
+<header><div class="nav"><a class="logo" href="#top">Sanorita<em>.</em></a><nav><a href="#services">Collections</a><a href="#why">Why us</a><a href="#visit">Visit</a><a class="btn" href="#enquire">Enquire on WhatsApp</a></nav></div></header>
+<main id="top">
+<div class="hero"><div><p class="eyebrow">Designer boutique · Boring Road, Patna · Since 2002</p><h1>Outfits made<br><em>only for you.</em></h1><p class="lead">Sanorita Boutique at Harihar Chamber, Boring Road — designer suits, designer blouses and customised dresses, dressing Patna since 2002 (per Justdial).</p>
+<div class="actions"><a class="btn wa" href="#enquire">💬 WhatsApp enquire on whatsapp (concept)</a><a class="btn alt" href="#services">Explore collections</a></div>
+<p class="note" style="margin-top:1rem">📍 Harihar Chamber, Boring Road, Patna</p></div>
+<div class="hero-card"><span class="pill">Since 2002 · ~4.6–4.9 ★ / ~154 ratings</span><h2>Two decades of dressing Patna.</h2><p>From festive suits to a blouse stitched exactly to your saree — browse the concept collections, then enquire about any piece on WhatsApp.</p></div></div>
+<div class="stats"><div class="stat"><strong>2002</strong><span>Established (per Justdial)</span></div><div class="stat"><strong>~4.6–4.9 ★</strong><span>Around 154 ratings</span></div><div class="stat"><strong>Boring Road</strong><span>Harihar Chamber, Patna</span></div></div>
+<section id="services"><div class="sec-head"><p class="eyebrow">Collections</p><h2 class="sec">Collections</h2><p>A sample edit of what Sanorita is known for. All listings below are sample content for illustration — confirm current services and prices directly with the business.</p></div>
+<div class="grid"><article class="card"><div class="icon">👗</div><h3>Designer suits</h3><p>Festive and occasion suits with detailed embroidery and finishing.</p><span class="sample">Sample</span><div class=price>Sample from ₹3,999</div><a class="mini" href="#enquire">Enquire about this →</a></article><article class="card"><div class="icon">🧵</div><h3>Designer blouses</h3><p>Made-to-measure blouses designed around your saree and fit.</p><span class="sample">Sample</span><div class=price>Sample from ₹1,499</div><a class="mini" href="#enquire">Enquire about this →</a></article><article class="card"><div class="icon">✂️</div><h3>Customised dresses</h3><p>Bring a design or an idea — stitched to your measurements.</p><span class="sample">Sample</span><div class=price>Sample price on enquiry</div><a class="mini" href="#enquire">Enquire about this →</a></article><article class="card"><div class="icon">🪔</div><h3>Festive edit</h3><p>Seasonal pieces for Diwali, weddings and celebrations.</p><span class="sample">Sample</span><div class=price>Sample from ₹4,999</div><a class="mini" href="#enquire">Enquire about this →</a></article><article class="card"><div class="icon">💍</div><h3>Bridal & trousseau</h3><p>Coordinated outfits for brides and family functions.</p><span class="sample">Sample</span><div class=price>Sample price on enquiry</div><a class="mini" href="#enquire">Enquire about this →</a></article><article class="card"><div class="icon">👚</div><h3>Everyday elegance</h3><p>Comfortable designer pieces for work and small occasions.</p><span class="sample">Sample</span><div class=price>Sample from ₹1,999</div><a class="mini" href="#enquire">Enquire about this →</a></article></div></section>
+<section><div class="sec-head"><p class="eyebrow">Lookbook — concept</p><h2 class="sec">This season's silhouettes</h2><p>Placeholder panels in place of real photography. On the official website, each look would show Sanorita's own outfits with a WhatsApp enquiry button per piece.</p></div>
+<div class="grid">
+<article class="card" style="background:linear-gradient(160deg,#7f1d3a,#c2436b);color:#fff;border:0;min-height:260px;display:flex;flex-direction:column;justify-content:flex-end"><h3>The Festive Suit</h3><p style="color:#ffe4ec">Sample look · embroidered festive edit</p><a class="mini" style="color:#fff" href="#enquire">WhatsApp enquiry (concept) →</a></article>
+<article class="card" style="background:linear-gradient(160deg,#92400e,#d97706);color:#fff;border:0;min-height:260px;display:flex;flex-direction:column;justify-content:flex-end"><h3>The Designer Blouse</h3><p style="color:#fef3c7">Sample look · made-to-measure fit</p><a class="mini" style="color:#fff" href="#enquire">WhatsApp enquiry (concept) →</a></article>
+<article class="card" style="background:linear-gradient(160deg,#134e4a,#0f766e);color:#fff;border:0;min-height:260px;display:flex;flex-direction:column;justify-content:flex-end"><h3>The Custom Dress</h3><p style="color:#ccfbf1">Sample look · stitched to your design</p><a class="mini" style="color:#fff" href="#enquire">WhatsApp enquiry (concept) →</a></article>
+</div></section>
+<section id="why"><div class="band"><p class="eyebrow" style="color:#fde68a">Why Sanorita Boutique</p><h2>A Boring Road name since 2002.</h2><p>Sanorita's Justdial listing dates the boutique to 2002, with ratings around 4.6–4.9 stars from roughly 154 customers. On the official website, this space would hold real outfit photography, customer stories and fitting appointments.</p></div></section>
+<section><div class="sec-head"><p class="eyebrow">How it works</p><h2 class="sec">Simple, from enquiry to visit</h2></div><div class="steps"><div class="step"><span>1</span><h3>Browse</h3><p>See a style you like in the collections or lookbook.</p></div><div class="step"><span>2</span><h3>Enquire</h3><p>WhatsApp the piece — ask price, fabric and sizes.</p></div><div class="step"><span>3</span><h3>Visit & measure</h3><p>Try, choose fabric and get measured at the store.</p></div><div class="step"><span>4</span><h3>Collect</h3><p>Your outfit, finished and fitted, ready to wear.</p></div></div></section>
+<section id="enquire" class="enquire"><div><p class="eyebrow">Enquire on WhatsApp — concept</p><h2 class="sec">Ask about an outfit</h2><p style="color:#82636d">Tell us the occasion and what you have in mind. On the official website, every outfit would carry its own WhatsApp enquiry button.</p>
+<p style="margin-top:1.2rem"><strong id="visit">Visit us</strong><br>Harihar Chamber, Boring Road, Patna<br><span class="note">Opening hours, phone and WhatsApp number to be added on the official website.</span></p>
+<div class="actions"><a class="btn wa" href="#enquire">💬 Chat on WhatsApp (concept button)</a></div></div>
+<form onsubmit="event.preventDefault();document.getElementById('msg').style.display='block'">
+<p class="note"><strong>Concept form — non-functional.</strong> This mockup does not send or store anything.</p>
+<label>Your name<input required placeholder="e.g. Priya Sharma"></label>
+<label>Phone / WhatsApp<input placeholder="Your number"></label>
+<label>I'm interested in<select><option>Designer suits</option><option>Designer blouses</option><option>Customised dresses</option><option>Festive edit</option><option>Bridal & trousseau</option><option>Everyday elegance</option><option>Something else</option></select></label>
+<label>Message<textarea rows="3" placeholder="e.g. Need a designer blouse for a wedding next month…"></textarea></label>
+<button class="btn" type="submit">Send enquiry (concept)</button>
+<div id="msg">Thanks! On the official website, this would reach Sanorita Boutique instantly. (Concept only — nothing was sent.)</div>
+</form></section>
+</main>
+<a class="btn wa float" href="#enquire">💬 WhatsApp (concept)</a>
+<footer><p><strong>Sanorita Boutique</strong> · Harihar Chamber, Boring Road, Patna</p><p style="margin-top:.8rem">Concept mockup by Pushkar Mishra, Patna — not the official website. Sample content for illustration.</p></footer>
+</body></html>
